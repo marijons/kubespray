@@ -1,0 +1,25 @@
+all:
+  hosts: null
+  vars:
+    ansible_user: ubuntu
+    ansible_ssh_private_key_file: /local/home/marijons/.ssh/id_rsa
+    ssh_known_hosts_file: '{{ lookup(''env'', ''CUSTOM_KNOWN_HOSTS'') }}'
+    ansible_ssh_common_args: -o StrictHostKeyChecking=yes -o UserKnownHostsFile={{ ssh_known_hosts_file }}
+  children:
+    kube_control_plane:
+      hosts:
+        vm-master-1:
+          ansible_host: 192.168.122.20
+    kube_node:
+      hosts:
+        vm-node-1:
+          ansible_host: 192.168.122.41
+        vm-node-2:
+          ansible_host: 192.168.122.53
+        vm-node-3:
+          ansible_host: 192.168.122.74
+        vm-node-4:
+          ansible_host: 192.168.122.2
+    etcd:
+      hosts:
+        vm-master-1: {}

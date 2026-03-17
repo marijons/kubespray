@@ -1,0 +1,24 @@
+Host vm-node-1
+    HostName 192.168.122.41
+    User ubuntu
+    IdentityFile /local/home/marijons/.ssh/id_rsa
+
+Host vm-node-2
+    HostName 192.168.122.53
+    User ubuntu
+    IdentityFile /local/home/marijons/.ssh/id_rsa
+
+Host vm-node-3
+    HostName 192.168.122.74
+    User ubuntu
+    IdentityFile /local/home/marijons/.ssh/id_rsa
+
+Host vm-node-4
+    HostName 192.168.122.2
+    User ubuntu
+    IdentityFile /local/home/marijons/.ssh/id_rsa
+
+Host vm-master-1
+    HostName 192.168.122.20
+    User ubuntu
+    IdentityFile /local/home/marijons/.ssh/id_rsa
