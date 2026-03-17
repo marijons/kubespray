@@ -1,0 +1,7 @@
+upstream_dns_servers:
+  - 192.168.122.1
+http_proxy: "{{ lookup('env', 'HTTP_PROXY') }}"
+https_proxy: "{{ lookup('env', 'HTTPS_PROXY') }}"
+unsafe_show_logs: true
+kubeconfig_localhost: true
+interpreter_python: /usr/bin/python3.10
