@@ -5,3 +5,5 @@ https_proxy: "{{ lookup('env', 'HTTPS_PROXY') }}"
 unsafe_show_logs: true
 kubeconfig_localhost: true
 interpreter_python: /usr/bin/python3.10
+kubelet_fail_swap_on: false
+
