@@ -29,6 +29,11 @@ inventory/*
 !inventory/local
 !inventory/sample
 inventory/*/artifacts/
+!inventory/my_cluster/
+!inventory/my_cluster/**
+inventory/my_cluster/artifacts/
+inventory/my_cluster/credentials/
+inventory/my_cluster/**/credentials/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
