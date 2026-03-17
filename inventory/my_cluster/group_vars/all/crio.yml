@@ -17,6 +17,24 @@ crio_registries:
     blocked: false
     unqualified: false
 
+  - prefix: "quay.io"
+    location: "artifactory.st.com/citoolsccc-docker-registry"
+    insecure: false
+    blocked: false
+    unqualified: false
+
+  - prefix: "ghcr.io"
+    location: "artifactory.st.com/citoolsccc-docker-registry"
+    insecure: false
+    blocked: false
+    unqualified: false
+
+  - prefix: "registry.k8s.io"
+    location: "artifactory.st.com/citoolsccc-docker-registry"
+    insecure: false
+    blocked: false
+    unqualified: false
+
 crio_registry_auth:
   - registry: artifactory.st.com
     username: "{{ lookup('pipe', 'bao kv get -format=json k8s-kv/kubespray_test/artifactory | jq -r \".data.data.username\"') }}"
